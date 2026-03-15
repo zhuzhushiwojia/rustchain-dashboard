@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5f6fa;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 15px;
+  }
+  
+  .cardValue {
+    font-size: 1.5em !important;
+  }
+}
